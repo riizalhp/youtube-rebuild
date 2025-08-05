@@ -1,0 +1,5 @@
+{
+  "name": "ViewTube - Video Platform",
+  "description": "A modern web application that mimics YouTube, featuring both long-form video browsing and a vertical 'Shorts' feed, built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
